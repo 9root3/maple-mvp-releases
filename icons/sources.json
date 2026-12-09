@@ -225,28 +225,25 @@
     {
       "key": "blue-archive-coordi-vol1",
       "name": "블루 아카이브 코디 컬렉션 Vol.1",
-      "kind": "placeholder",
-      "iconName": "Wrapped Gift",
-      "credit": "Twemoji by Twitter, Inc. and other contributors",
-      "license": "CC-BY-4.0",
-      "sourceUrl": "https://raw.githubusercontent.com/twitter/twemoji/v14.0.2/assets/72x72/1f381.png",
+      "kind": "derived",
+      "sourceUrl": "https://lwi.nexon.com/maplestory/2026/1119_board/04A1FC6E29D01749.png",
       "referenceUrl": "https://maplestory.nexon.com/News/CashShop/Sale/654",
-      "width": 72,
-      "height": 72,
-      "sha256": "1d8142ccc2d696dd6571ff277ec26b81d4231e1e00377aebaa5270a5f37075d5"
+      "derivation": "Cropped from the x1 product art in the official sale notice and reduced from 4x to native pixels. The x1 badge covered the lower-right corner; those pixels were filled from the Goods Vol.1 box (same sprite, aligned on the outline) through a colour mapping learned on the uncovered pixels. Background removed.",
+      "width": 32,
+      "height": 31,
+      "sha256": "ea3c85465dd13a6a870451e53d86ba2e1d211f59abe1321f68108882da87a84f",
+      "fillSourceUrl": "https://lwi.nexon.com/maplestory/2026/1119_board/P3S9QSYEKERZ9WJX.png"
     },
     {
       "key": "blue-archive-goods-vol1",
       "name": "블루 아카이브 굿즈 컬렉션 Vol.1",
-      "kind": "placeholder",
-      "iconName": "Shopping Bags",
-      "credit": "Twemoji by Twitter, Inc. and other contributors",
-      "license": "CC-BY-4.0",
-      "sourceUrl": "https://raw.githubusercontent.com/twitter/twemoji/v14.0.2/assets/72x72/1f6cd.png",
+      "kind": "derived",
+      "sourceUrl": "https://lwi.nexon.com/maplestory/2026/1119_board/P3S9QSYEKERZ9WJX.png",
       "referenceUrl": "https://maplestory.nexon.com/News/CashShop/Sale/655",
-      "width": 72,
-      "height": 72,
-      "sha256": "52bc41d5c72c13660d70642f006f87b9e2552be2619bbe50b0f32665d1778cb1"
+      "derivation": "Cropped from the x1 product art in the official sale notice and reduced from 3x to native pixels. The x1 badge sits outside the box. Background removed.",
+      "width": 33,
+      "height": 32,
+      "sha256": "bdd45a16bf9d405c37a13d6b2e8d0c4a8a5c51e2939c079c093a4bb4af514662"
     }
   ]
 }
